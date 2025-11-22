@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+</head>
+<script>
+    $(function(){
+        $('#btn').click(function(){
+           var n=parseInt($('#num').val());
+           if (n%400===0){
+            $('#text').val("leapyear");
+           } else if (n%100===0){
+            $('#text').val("not a leapyear");
+           } else if (n%4===0){
+            $('#text').val("leapyear");
+           } else {
+            $('#text').val("not a leapyear");
+           }
+        })
+    })
+</script>
+<body>
+    <form action="">
+        year:<input type="number" id="num"><br>
+        <button type="button" id="btn">check</button><br>
+        Result:<input type="text" id="text">
+    </form>
+</body>
+</html>

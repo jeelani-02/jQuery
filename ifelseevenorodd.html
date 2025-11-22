@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+
+    <script>
+        $(function(){
+            $('#btn').click(function(){
+                var n=parseInt($('#num').val());
+                if(n%2===0){
+                    $('#text').val("even");
+                }else{
+                    $('#text').val("odd");
+                }
+            })
+        })
+    </script>
+</head>
+<body>
+    <form action="">
+        Number:<input type="number" id="num"><br>
+        <button type="button" id="btn">click</button><br>
+        Result:<input type="text" id="text">
+    </form>
+</body>
+</html>

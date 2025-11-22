@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+    <script>
+        $(function(){
+            $('#btn').click(function(){
+                var a= Math.PI*parseInt($('#rad').val())*parseInt($('#rad').val());
+                $('#are').val(a.toFixed(2));
+            })
+        })
+    </script>
+
+</head>
+<body>
+    <form action="">
+        Radius:<input type="number" id="rad"><br>
+        <button type="button" id="btn">click</button><br>
+        Area:<input type="number" id="are">
+    </form>
+</body>
+</html>

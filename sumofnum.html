@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+        <script>
+        $(function () {
+            $('#btn').click(function () {
+                var n = parseInt($('#txtNo').val());
+                var s = 0;
+                for (let i = 1; i <= n; i++) {
+                    s = s + i;
+                }
+                $('#txtRes').val(s);
+            });
+        }); 
+    </script>
+
+</head>
+
+<body>
+
+    <form action="">
+        Limit: <input type="number" name="txtNo" id="txtNo"><br>
+        <button id="btn" name="btn" type="button">Add</button><br>
+        Result: <input type="number" name="txtRes" id="txtRes"><br>
+    </form>
+</body>
+
+</html>
